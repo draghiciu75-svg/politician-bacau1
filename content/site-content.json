@@ -1,20 +1,29 @@
 {
   "metadata": {
-    "title": "Nu candidez. Doar observ și râd. | Bacău",
-    "description": "Site de satiră despre administrația locală din Bacău: observații, propuneri absurde și umor, fără promisiuni electorale."
+    "title": "Partidul | Bacău",
+    "description": "Site de satiră despre administrația locală din Bacău: observații, propuneri absurde și umor, fără promisiuni electorale.",
+    "pages": {
+      "home": "Partidul | Bacău",
+      "observatii": "Observații | Partidul",
+      "propuneri": "Propuneri | Partidul",
+      "comparatie": "Comparație | Partidul",
+      "despre": "Despre | Partidul",
+      "manifest": "Manifest | Partidul",
+      "contact": "Contact | Partidul"
+    }
   },
   "hero": {
-    "eyebrow": "Bacău · Administrație · Diaspora · Credință",
-    "title": "Nu candidez.",
-    "titleAccent": "Doar observ și râd.",
-    "description": "Un site de satiră despre administrația locală: mai puține promisiuni, mai multă observație și zero ședințe cu ușa închisă — dar cu ușa deschisă la glumă.",
+    "eyebrow": "Rusia e întinsă, dar Bacăul e și mai întins — Prut–Atlantic, noi vorbim mai multe limbi",
+    "title": "Zero școală, zero realizări, zero chef de muncă. **Votați-mă** pentru stabilitate: **productivitate zero**, dar **consecvență deplină**.",
+    "titleAccent": "",
+    "description": "Atuul meu? **Origine garantată: Bacău**. Restul e zgomot de fond. **Votați-mă**, plecați cu bine în diaspora — **ne vedem de Crăciun**.",
     "primaryAction": {
       "label": "Vezi propunerile absurde",
-      "href": "#propuneri"
+      "href": "propuneri.html"
     },
     "secondaryAction": {
       "label": "Scrie-mi",
-      "href": "#contact"
+      "href": "contact.html"
     },
     "schedule": {
       "eyebrow": "Programul zilei",
@@ -41,8 +50,8 @@
   },
   "observations": {
     "eyebrow": "Observații cu sursă și fără surprize",
-    "title": "Realitatea,",
-    "titleAccent": "cu mai mult umor.",
+    "title": "Dragi băcăuani: vă pasă de mine? Nici mie de voi. **Votați Partidul.** E onest.",
+    "titleAccent": "",
     "lead": "Trei observații despre cum arată administrația când formularul are mai multe pagini decât răbdarea cetățeanului.",
     "items": [
       {
@@ -133,9 +142,33 @@
     "title": "Constantin Daniel Ziegler.",
     "titleAccent": "Fără promisiuni.",
     "paragraphs": [
-      "Am lucrat în administrație în Germania și în comunități din SUA. M-am întors în Bacău să observ, să comentez și să râd. Nu candidez; nu promit funcții, nu promit bani și nu promit ședințe cu ușa închisă.",
-      "Ce fac aici? Observații, glume și propuneri absurde. Dacă pot face ceva util, fac. Dacă nu, măcar spun adevărul cu zâmbetul pe buze."
+      "Administrație germană și americană? Mi-a ajuns: **muncă multă, bani puțini**. Trec pe **efort minim și buget maxim** — vreau un concediu lung, cu mandat de liniște. Oricum, singurul lucru care nu mă interesează e cine câștigă."
     ]
+  },
+  "manifest": {
+    "eyebrow": "Rubrică satirică",
+    "title": "Manifestul Partidului",
+    "subtitle": "Manifest fictiv pentru un mandat fără așteptări",
+    "lead": "Dragi băcăuani: vă pasă de mine? Nici mie de voi. Tocmai de aceea, relația noastră pornește pe baze curate — indiferență reciprocă certificată și zero promisiuni false.",
+    "sections": [
+      {
+        "title": "1. Singura calificare reală",
+        "text": "Care e atuul meu? M-am născut în Bacău. Originea e garantată, iar restul reprezintă simple detalii administrative și zgomot de fond."
+      },
+      {
+        "title": "2. Un CV imaculat",
+        "text": "Vin fără școală care să-mi umple capul de teorii, fără realizări — deci fără greșeli la activ — și fără chef de muncă, drept garanție că nu stric nimic. Productivitate zero, consecvență deplină: promit solemn să nu vă încurc."
+      },
+      {
+        "title": "3. Bugetul și alte mistere",
+        "text": "Degeaba mă trimiteți în Parlament dacă plec acasă tot sărac. Nu mă îmbogățesc pentru mine, ci din pură datorie locală: prestigiul județului cere standarde înalte și refuz să fac Bacăul de râs în capitală."
+      },
+      {
+        "title": "4. Bilanț de iarnă",
+        "text": "Plec liniștit în diaspora. Ne vedem de Crăciun, la întâlnirea anuală de bilanț, parcați diplomatic pe avarii."
+      }
+    ],
+    "closing": "Text fictiv și satiric. — Candidatul cel mai odihnit"
   },
   "contact": {
     "eyebrow": "Contact",
