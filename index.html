@@ -37,14 +37,6 @@ body{margin:0;font:17px/1.7 Georgia,"Times New Roman",serif;background:var(--pap
 .propunere h3{font:600 1.08rem Georgia,serif;margin:16px 0 6px;color:var(--green)}
 .propunere p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.7}
 
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:28px 0}
-.gallery figure{margin:0;position:relative;overflow:hidden;background:#eae5da}
-.gallery img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .6s}
-.gallery figure:hover img{transform:scale(1.05)}
-.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;background:linear-gradient(to top,rgba(11,31,26,.92),transparent);color:#fffefa;font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.04em;line-height:1.4}
-.gallery-wide{grid-column:span 2}
-.gallery-wide img{height:320px}
-
 .cine{background:#eae5da}
 .cine p{color:var(--muted);line-height:1.8;max-width:640px}
 .cine strong{color:var(--ink)}
@@ -60,10 +52,6 @@ body{margin:0;font:17px/1.7 Georgia,"Times New Roman",serif;background:var(--pap
   .hero{padding:64px 0 52px}
   .section{padding:52px 0}
   .pamflet{padding:22px 20px}
-  .gallery{grid-template-columns:1fr}
-  .gallery-wide{grid-column:auto}
-  .gallery-wide img{height:240px}
-  .gallery img{height:200px}
 }
 </style>
 </head>
@@ -84,21 +72,6 @@ body{margin:0;font:17px/1.7 Georgia,"Times New Roman",serif;background:var(--pap
     <h2>Deșteptarea — ziarul în care<br><em>toți sunt frumoși.</em></h2>
     <p class="lead">În fiecare zi, aceleași fețe. Aceleași zâmbete. Aceleași mâini care taie panglici. Nimeni nu-i vede niciodată făcând ceva concret — dar îi vezi mereu în ziar. Pentru că au plătit.</p>
 
-    <div class="gallery">
-      <figure class="gallery-wide">
-        <img src="./img/bacau-primaria.jpg" alt="Primăria Bacău" loading="lazy">
-        <figcaption>Primăria Bacău — unde se decid lucrurile care nu se văd.</figcaption>
-      </figure>
-      <figure>
-        <img src="./img/bacau-coada.jpg" alt="Coadă la ghișeu" loading="lazy">
-        <figcaption>La ghișeu. Trei ore, două uși, un drum înapoi.</figcaption>
-      </figure>
-      <figure>
-        <img src="./img/bacau-santier.jpg" alt="Șantier neterminat" loading="lazy">
-        <figcaption>Panglica s-a tăiat. Drumul a rămas.</figcaption>
-      </figure>
-    </div>
-
     <div class="pamflet">
       <h3>„Aleșii care apar, dar nu se văd"</h3>
       <p>Deșteptarea are 36 de ani de tradiție. În fiecare zi, paginile sunt pline de pozele consilierilor locali și județeni. La inaugurări, la tăieri de panglici, la „întâlniri cu cetățenii". Dar când e vorba de o groapă în asfalt, de un autobuz care nu vine, de un certificat care durează trei ore — nu-i vezi nicăieri. Pozele sunt pentru ei. Reclamele sunt plătite. Cetățeanul rămâne cu coada la ghișeu.</p>
@@ -118,17 +91,6 @@ body{margin:0;font:17px/1.7 Georgia,"Times New Roman",serif;background:var(--pap
     <p class="eyebrow">Karlsruhe vs. Bacău</p>
     <h2>Ce am văzut acolo.<br><em>Ce văd aici.</em></h2>
     <p class="lead">Doi ani la Landratsamt Karlsruhe. Jumătate de an pentru guvernul federal german. Nu e teorie — e ce am făcut cu mâinile mele.</p>
-
-    <div class="gallery">
-      <figure>
-        <img src="./img/karlsruhe-landratsamt.jpg" alt="Landratsamt Karlsruhe" loading="lazy">
-        <figcaption>Landratsamt Karlsruhe — unde certificatul se eliberează în 3 minute.</figcaption>
-      </figure>
-      <figure>
-        <img src="./img/bacau-ghiseu.jpg" alt="Ghișeu în Bacău" loading="lazy">
-        <figcaption>La Bacău — unde afli la ghișeu că trebuia la alt ghișeu.</figcaption>
-      </figure>
-    </div>
 
     <div class="pamflet">
       <h3>La Karlsruhe: certificatul în 3 minute. La Bacău: trei ore, două ghișee, un drum înapoi.</h3>
@@ -198,17 +160,6 @@ body{margin:0;font:17px/1.7 Georgia,"Times New Roman",serif;background:var(--pap
     <p class="eyebrow">Diaspora</p>
     <h2>Băcăuanii din Germania.<br><em>Ce îi împiedică să se întoarcă.</em></h2>
     <p class="lead">Bacăul are una dintre cele mai mari ponderi de forță de muncă plecată în străinătate. Germania are programe concrete de reintegrare. Bacăul are... ghișee.</p>
-
-    <div class="gallery">
-      <figure>
-        <img src="./img/diaspora-germania.jpg" alt="Diaspora în Germania" loading="lazy">
-        <figcaption>Diaspora — cei care au plecat. Și care s-ar întoarce, dacă ar putea.</figcaption>
-      </figure>
-      <figure>
-        <img src="./img/diaspora-intoarcere.jpg" alt="Întoarcere în Bacău" loading="lazy">
-        <figcaption>Întoarcerea — unde începe coada la ghișeu.</figcaption>
-      </figure>
-    </div>
 
     <div class="pamflet">
       <h3>„M-am întors acasă. Și am plecat iar."</h3>
