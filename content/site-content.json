@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "title": "Nu candidez. Doar observ și râd. | Bacău",
+    "description": "Site de satiră despre administrația locală din Bacău: observații, propuneri absurde și umor, fără promisiuni electorale."
+  },
+  "hero": {
+    "eyebrow": "Bacău · Administrație · Diaspora · Credință",
+    "title": "Nu candidez.",
+    "titleAccent": "Doar observ și râd.",
+    "description": "Un site de satiră despre administrația locală: mai puține promisiuni, mai multă observație și zero ședințe cu ușa închisă — dar cu ușa deschisă la glumă.",
+    "primaryAction": {
+      "label": "Vezi propunerile absurde",
+      "href": "#propuneri"
+    },
+    "secondaryAction": {
+      "label": "Scrie-mi",
+      "href": "#contact"
+    },
+    "schedule": {
+      "eyebrow": "Programul zilei",
+      "title": "Inaugurarea, versiunea oficială",
+      "items": [
+        {
+          "time": "09:00",
+          "text": "Se taie panglica."
+        },
+        {
+          "time": "09:05",
+          "text": "Se caută panglica."
+        },
+        {
+          "time": "09:10",
+          "text": "Se anunță că drumul e gata."
+        },
+        {
+          "time": "09:15",
+          "text": "Se descoperă că nu e."
+        }
+      ]
+    }
+  },
+  "observations": {
+    "eyebrow": "Observații cu sursă și fără surprize",
+    "title": "Realitatea,",
+    "titleAccent": "cu mai mult umor.",
+    "lead": "Trei observații despre cum arată administrația când formularul are mai multe pagini decât răbdarea cetățeanului.",
+    "items": [
+      {
+        "tag": "Ghișeul unic",
+        "title": "O ușă, trei răspunsuri",
+        "text": "La Karlsruhe, certificatul e gata când pleci de la ghișeu. La Bacău, e gata când pleci de la alt ghișeu. Uneori, de la al treilea."
+      },
+      {
+        "tag": "Digitalizare",
+        "title": "Formularul online",
+        "text": "Are 14 câmpuri și un captcha care te întreabă dacă ești robot. Dacă ești om, trebuie să suni la primărie ca să completezi câmpul 15."
+      },
+      {
+        "tag": "Transparență",
+        "title": "Ședința publică",
+        "text": "Se transmite live, dar procesul verbal apare după următoarea ședință. Măcar live-stream-ul are mai multă transparență decât documentul final."
+      }
+    ]
+  },
+  "proposals": {
+    "eyebrow": "Propuneri absurde pentru o administrație reală",
+    "title": "Idei care",
+    "titleAccent": "funcționează mai bine decât realitatea.",
+    "lead": "Inspirate de umorul politic german: propuneri atât de absurde încât devin evidente.",
+    "items": [
+      {
+        "title": "Panglica doar după asfalt",
+        "text": "Nu mai tăiem panglica la inaugurare. Tăiem abia când drumul e circulabil. Altfel, e doar o ceremonie cu foamie."
+      },
+      {
+        "title": "Raport public la 30 de zile",
+        "text": "Fiecare consilier publică ce a rezolvat, ce a propus și ce a promis. Dacă lipsește ceva, completăm cu scuze oficiale."
+      },
+      {
+        "title": "Ghișeu unic, ușă unică",
+        "text": "Un ghișeu, o ușă, un program și un funcționar care chiar răspunde. Restul sunt decor."
+      },
+      {
+        "title": "Interzicem „în curând”",
+        "text": "În documente oficiale, doar date concrete. „În curând” devine „nu se știe”."
+      },
+      {
+        "title": "Taxă pentru promisiuni",
+        "text": "Pentru fiecare promisiune neîndeplinită, o taxă simbolică de 10% din salariu. Bugetul primăriei rămâne neatins; portofelul nu."
+      },
+      {
+        "title": "Ședințe live cu comentarii",
+        "text": "Transmise live, cu comentarii deschise și proces verbal public în aceeași zi. Nu după șase luni."
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Karlsruhe vs. Bacău",
+    "title": "Acolo și",
+    "titleAccent": "aici.",
+    "lead": "O comparație satirică între două moduri de a rezolva aceeași hârtie.",
+    "caption": "Comparație umoristică, nu studiu statistic.",
+    "headers": [
+      "Situație",
+      "La Karlsruhe",
+      "La Bacău"
+    ],
+    "rows": [
+      {
+        "label": "Certificat",
+        "left": "3 minute",
+        "right": "3 ore și un drum înapoi"
+      },
+      {
+        "label": "Formular",
+        "left": "Online",
+        "right": "PDF scanat și semnat de trei ori"
+      },
+      {
+        "label": "Funcționar",
+        "left": "Te sună",
+        "right": "Tu îl cauți"
+      },
+      {
+        "label": "Diaspora",
+        "left": "Program de reintegrare",
+        "right": "Program de revenire la ghișeu"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Cine sunt",
+    "title": "Constantin Daniel Ziegler.",
+    "titleAccent": "Fără promisiuni.",
+    "paragraphs": [
+      "Am lucrat în administrație în Germania și în comunități din SUA. M-am întors în Bacău să observ, să comentez și să râd. Nu candidez; nu promit funcții, nu promit bani și nu promit ședințe cu ușa închisă.",
+      "Ce fac aici? Observații, glume și propuneri absurde. Dacă pot face ceva util, fac. Dacă nu, măcar spun adevărul cu zâmbetul pe buze."
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Hai să vorbim.",
+    "text": "Dacă ai o observație, o glumă sau doar vrei să vezi cum arată un ghișeu unic real, scrie-mi.",
+    "email": "11constantindan@gmail.com"
+  },
+  "footer": {
+    "text": "Constantin Daniel Ziegler · Bacău · Fără promisiuni. Doar observații.",
+    "disclaimer": "Site de satiră. Textele sunt exagerări umoristice, nu afirmații factuale sau recomandări electorale."
+  }
+}
