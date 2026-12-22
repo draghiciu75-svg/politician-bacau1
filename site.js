@@ -115,7 +115,7 @@ const renderComparison = (section) => {
 };
 
 const renderAbout = (section) => {
-  const paragraphs = section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('');
+  const paragraphs = section.paragraphs.map((paragraph) => `<p>${renderInline(paragraph)}</p>`).join('');
 
   return `
   <section class="section about" id="despre" aria-labelledby="despre-title">
