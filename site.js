@@ -16,6 +16,14 @@ const safeHref = (value) => {
   return '#';
 };
 
+const safeImageSrc = (value) => {
+  const src = String(value);
+  if (src.startsWith('img/') || src.startsWith('./img/') || src.startsWith('https://')) {
+    return escapeHtml(src);
+  }
+  return '';
+};
+
 const renderSectionHead = (section, id) => {
   const accent = section.titleAccent ? ` <em>${renderInline(section.titleAccent)}</em>` : '';
 
@@ -56,6 +64,26 @@ const renderHero = (hero) => {
   </section>`;
 };
 
+const renderHome = (content) => {
+  const comics = content.home.comics.map((item) => `
+    <figure class="comic-card">
+      <img src="${safeImageSrc(item.src)}" alt="${escapeHtml(item.alt)}" loading="lazy">
+      <figcaption>${renderInline(item.caption)}</figcaption>
+    </figure>`).join('');
+
+  return `
+    ${renderHero(content.hero)}
+    <section class="section" id="poze" aria-labelledby="poze-title">
+      <div class="shell">
+        <div class="section-head">
+          <p class="eyebrow">${escapeHtml(content.home.eyebrow)}</p>
+          <h2 id="poze-title">${renderInline(content.home.title)}</h2>
+        </div>
+        <div class="comic-gallery">${comics}</div>
+      </div>
+    </section>`;
+};
+
 const renderObservations = (section) => {
   const items = section.items.map((item) => `
     <article class="card">
@@ -90,29 +118,15 @@ const renderProposals = (section) => {
   </section>`;
 };
 
-const renderComparison = (section) => {
-  const headers = section.headers.map((header) => `<th scope="col">${escapeHtml(header)}</th>`).join('');
-  const rows = section.rows.map((row) => `
-    <tr>
-      <th scope="row">${escapeHtml(row.label)}</th>
-      <td>${escapeHtml(row.left)}</td>
-      <td>${escapeHtml(row.right)}</td>
-    </tr>`).join('');
-
-  return `
+const renderComparison = (section) => `
   <section class="section compare" id="comparatie" aria-labelledby="comparatie-title">
     <div class="shell">
       ${renderSectionHead(section, 'comparatie')}
-      <div class="table-wrap">
-        <table>
-          <caption>${escapeHtml(section.caption)}</caption>
-          <thead><tr>${headers}</tr></thead>
-          <tbody>${rows}</tbody>
-        </table>
+      <div class="card">
+        <p>${renderInline(section.text)}</p>
       </div>
     </div>
   </section>`;
-};
 
 const renderAbout = (section) => {
   const paragraphs = section.paragraphs.map((paragraph) => `<p>${renderInline(paragraph)}</p>`).join('');
@@ -172,7 +186,7 @@ const renderManifest = (section) => {
 };
 
 const pageRenderers = {
-  home: (content) => renderHero(content.hero),
+  home: (content) => renderHome(content),
   observatii: (content) => renderObservations(content.observations),
   propuneri: (content) => renderProposals(content.proposals),
   comparatie: (content) => renderComparison(content.comparison),
