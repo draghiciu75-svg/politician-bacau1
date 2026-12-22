@@ -20,10 +20,11 @@ Main sections:
 
 - `metadata.pages` — page titles
 - `hero` — homepage headline, actions and schedule
+- `home.comics` — comic images and captions for the homepage gallery
 - `observations.items` — observation cards
 - `proposals.items` — absurd proposal cards
 - `manifest.sections` — satirical manifesto sections
-- `comparison.rows` — comparison table rows
+- `comparison.text` — text shown instead of the comparison table
 - `about.paragraphs` — about text
 - `contact` and `footer` — contact details and disclaimer
 
@@ -41,5 +42,6 @@ Main sections:
 
 - `site.css` — shared styles
 - `site.js` — renders the selected page from JSON using `data-page`
+- `img/` — local comic SVG images
 - `content/site-content.json` — editable content
 - `README.md` — project and development notes

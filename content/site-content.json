@@ -12,6 +12,42 @@
       "contact": "Contact | Partidul"
     }
   },
+  "home": {
+    "eyebrow": "Galerie comică",
+    "title": "Poze comice pentru o zi fără așteptări.",
+    "comics": [
+      {
+        "src": "img/comic-stamp.svg",
+        "alt": "Ștampilă comică cu cuvântul FOLOS",
+        "caption": "Ștampila cu folos."
+      },
+      {
+        "src": "img/comic-vacation.svg",
+        "alt": "Concediu comic cu umbrelă și valiză",
+        "caption": "Concediu lung, cu mandat de liniște."
+      },
+      {
+        "src": "img/comic-paperwork.svg",
+        "alt": "Munte de formulare și o cafea",
+        "caption": "Formulare fără capăt."
+      },
+      {
+        "src": "img/comic-wallet.svg",
+        "alt": "Portofel gol cu o monedă",
+        "caption": "Bani puțini, buget maxim."
+      },
+      {
+        "src": "img/comic-clock.svg",
+        "alt": "Ceas comic cu timp pierdut",
+        "caption": "Timp pentru nimic."
+      },
+      {
+        "src": "img/comic-diplomat.svg",
+        "alt": "Valiză diplomatică cu cravată",
+        "caption": "Bilanț diplomatic de Crăciun."
+      }
+    ]
+  },
   "hero": {
     "eyebrow": "Rusia e întinsă, dar Bacăul e și mai întins — Prut–Atlantic, noi vorbim mai multe limbi",
     "title": "Zero școală, zero realizări, zero chef de muncă. **Votați-mă** pentru stabilitate: **productivitate zero**, dar **consecvență deplină**.",
@@ -108,41 +144,14 @@
     "title": "Acolo și",
     "titleAccent": "aici.",
     "lead": "O comparație satirică între două moduri de a rezolva aceeași hârtie.",
-    "caption": "Comparație umoristică, nu studiu statistic.",
-    "headers": [
-      "Situație",
-      "La Karlsruhe",
-      "La Bacău"
-    ],
-    "rows": [
-      {
-        "label": "Certificat",
-        "left": "3 minute",
-        "right": "3 ore și un drum înapoi"
-      },
-      {
-        "label": "Formular",
-        "left": "Online",
-        "right": "PDF scanat și semnat de trei ori"
-      },
-      {
-        "label": "Funcționar",
-        "left": "Te sună",
-        "right": "Tu îl cauți"
-      },
-      {
-        "label": "Diaspora",
-        "left": "Program de reintegrare",
-        "right": "Program de revenire la ghișeu"
-      }
-    ]
+    "text": "Eu nu promit să reformez nimic — m-ar obosi și pe mine, și pe domnii de la ghișeu. Singurul candidat complet detașat, căruia chiar nu-i pasă."
   },
   "about": {
     "eyebrow": "Cine sunt",
     "title": "Constantin Daniel Ziegler.",
     "titleAccent": "Fără promisiuni.",
     "paragraphs": [
-      "Administrație germană și americană? Mi-a ajuns: **muncă multă, bani puțini**. Trec pe **efort minim și buget maxim** — vreau un concediu lung, cu mandat de liniște. Oricum, singurul lucru care nu mă interesează e cine câștigă."
+      "După ani de trudă în administrația germană și americană, mi-a ajuns: **muncă multă, bani puțini**. Vreau să trec pe **efort minim și buget maxim**, un concediu lung, cu mandat de liniște. Folosiți ștampila cu folos, folosul meu."
     ]
   },
   "manifest": {
@@ -173,7 +182,7 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Hai să vorbim.",
-    "text": "Dacă ai o observație, o glumă sau doar vrei să vezi cum arată un ghișeu unic real, scrie-mi.",
+    "text": "Glumesc. Nu am timp.",
     "email": "11constantindan@gmail.com"
   },
   "footer": {

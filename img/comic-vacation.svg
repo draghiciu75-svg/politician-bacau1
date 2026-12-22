@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title">
+<title id="title">Concediu comic</title>
+<rect width="400" height="300" rx="24" fill="#f6f3ed"/>
+<rect x="8" y="8" width="384" height="284" rx="18" fill="none" stroke="#172923" stroke-width="6"/>
+
+<circle cx="320" cy="70" r="36" fill="#bd9564"/>
+<path d="M70 160Q200 50 330 160Z" fill="#142d27"/>
+<path d="M200 160v90" stroke="#172923" stroke-width="6"/>
+<path d="M120 160Q200 100 280 160" fill="none" stroke="#bd9564" stroke-width="8"/>
+<rect x="250" y="205" width="90" height="55" rx="10" fill="#bd9564" stroke="#172923" stroke-width="6"/>
+<path d="M275 205v-20h40v20" fill="none" stroke="#172923" stroke-width="6"/>
+<path d="M70 250h260" stroke="#172923" stroke-width="6" stroke-linecap="round"/>
+
+</svg>

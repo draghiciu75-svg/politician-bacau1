@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title">
+<title id="title">Valiză diplomatică</title>
+<rect width="400" height="300" rx="24" fill="#f6f3ed"/>
+<rect x="8" y="8" width="384" height="284" rx="18" fill="none" stroke="#172923" stroke-width="6"/>
+
+<rect x="90" y="120" width="220" height="120" rx="16" fill="#142d27" stroke="#172923" stroke-width="6"/>
+<path d="M150 120V90h100v30" fill="none" stroke="#172923" stroke-width="6"/>
+<path d="M200 150l-35-25v50zM200 150l35-25v50z" fill="#bd9564" stroke="#172923" stroke-width="4"/>
+<circle cx="200" cy="150" r="10" fill="#bd9564"/>
+<path d="M120 210h160" stroke="#bd9564" stroke-width="6" stroke-linecap="round"/>
+<circle cx="320" cy="80" r="28" fill="#bd9564" stroke="#172923" stroke-width="6"/>
+<path d="M305 80h30M320 65v30" stroke="#172923" stroke-width="5" stroke-linecap="round"/>
+
+</svg>
