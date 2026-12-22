@@ -67,3 +67,9 @@ tbody th{background:var(--white);color:var(--ink);width:22%}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .nav-links a[aria-current="page"]{color:var(--gold)}
 
+
+.manifest{max-width:780px}
+.manifest-section{background:var(--white);border-left:4px solid var(--gold);border-radius:0 18px 18px 0;padding:24px;margin-bottom:18px}
+.manifest-section h3{margin:0 0 10px;font-size:1.15rem}
+.manifest-section p{margin:0;color:var(--muted)}
+.manifest-closing{margin-top:28px;font-family:Georgia,"Times New Roman",serif;font-style:italic;color:var(--muted)}

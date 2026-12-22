@@ -147,12 +147,37 @@ const renderFooter = (footer) => `
     <p class="disclaimer">${escapeHtml(footer.disclaimer)}</p>
   </div>`;
 
+const renderManifest = (section) => {
+  const sections = section.sections.map((item) => `
+    <article class="manifest-section">
+      <h3>${renderInline(item.title)}</h3>
+      <p>${renderInline(item.text)}</p>
+    </article>`).join('');
+
+  return `
+  <section class="section" id="manifest" aria-labelledby="manifest-title">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">${escapeHtml(section.eyebrow)}</p>
+        <h2 id="manifest-title">${renderInline(section.title)}</h2>
+        <p class="lead">${renderInline(section.subtitle)}</p>
+      </div>
+      <div class="manifest">
+        <p class="lead">${renderInline(section.lead)}</p>
+        ${sections}
+        <p class="manifest-closing">${renderInline(section.closing)}</p>
+      </div>
+    </div>
+  </section>`;
+};
+
 const pageRenderers = {
   home: (content) => renderHero(content.hero),
   observatii: (content) => renderObservations(content.observations),
   propuneri: (content) => renderProposals(content.proposals),
   comparatie: (content) => renderComparison(content.comparison),
   despre: (content) => renderAbout(content.about),
+  manifest: (content) => renderManifest(content.manifest),
   contact: (content) => renderContact(content.contact)
 };
 

@@ -22,6 +22,7 @@ Main sections:
 - `hero` — homepage headline, actions and schedule
 - `observations.items` — observation cards
 - `proposals.items` — absurd proposal cards
+- `manifest.sections` — satirical manifesto sections
 - `comparison.rows` — comparison table rows
 - `about.paragraphs` — about text
 - `contact` and `footer` — contact details and disclaimer
@@ -31,6 +32,7 @@ Main sections:
 - `index.html` — homepage
 - `observatii.html` — observations
 - `propuneri.html` — proposals
+- `manifest.html` — satirical manifesto
 - `comparatie.html` — comparison
 - `despre.html` — about
 - `contact.html` — contact

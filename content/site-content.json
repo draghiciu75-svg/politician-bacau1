@@ -8,6 +8,7 @@
       "propuneri": "Propuneri | Partidul",
       "comparatie": "Comparație | Partidul",
       "despre": "Despre | Partidul",
+      "manifest": "Manifest | Partidul",
       "contact": "Contact | Partidul"
     }
   },
@@ -144,6 +145,31 @@
       "Am lucrat în administrație în Germania și în comunități din SUA. M-am întors în Bacău să observ, să comentez și să râd. Nu candidez; nu promit funcții, nu promit bani și nu promit ședințe cu ușa închisă.",
       "Ce fac aici? Observații, glume și propuneri absurde. Dacă pot face ceva util, fac. Dacă nu, măcar spun adevărul cu zâmbetul pe buze."
     ]
+  },
+  "manifest": {
+    "eyebrow": "Rubrică satirică",
+    "title": "Manifestul Partidului",
+    "subtitle": "Manifest fictiv pentru un mandat fără așteptări",
+    "lead": "Dragi băcăuani: vă pasă de mine? Nici mie de voi. Tocmai de aceea, relația noastră pornește pe baze curate — indiferență reciprocă certificată și zero promisiuni false.",
+    "sections": [
+      {
+        "title": "1. Singura calificare reală",
+        "text": "Care e atuul meu? M-am născut în Bacău. Originea e garantată, iar restul reprezintă simple detalii administrative și zgomot de fond."
+      },
+      {
+        "title": "2. Un CV imaculat",
+        "text": "Vin fără școală care să-mi umple capul de teorii, fără realizări — deci fără greșeli la activ — și fără chef de muncă, drept garanție că nu stric nimic. Productivitate zero, consecvență deplină: promit solemn să nu vă încurc."
+      },
+      {
+        "title": "3. Bugetul și alte mistere",
+        "text": "Degeaba mă trimiteți în Parlament dacă plec acasă tot sărac. Nu mă îmbogățesc pentru mine, ci din pură datorie locală: prestigiul județului cere standarde înalte și refuz să fac Bacăul de râs în capitală."
+      },
+      {
+        "title": "4. Bilanț de iarnă",
+        "text": "Plec liniștit în diaspora. Ne vedem de Crăciun, la întâlnirea anuală de bilanț, parcați diplomatic pe avarii."
+      }
+    ],
+    "closing": "Text fictiv și satiric. — Candidatul cel mai odihnit"
   },
   "contact": {
     "eyebrow": "Contact",
