@@ -5,9 +5,9 @@
   },
   "hero": {
     "eyebrow": "Rusia e întinsă, dar Bacăul e și mai întins — Prut–Atlantic, noi vorbim mai multe limbi",
-    "title": "Nu candidez.",
-    "titleAccent": "Doar observ și râd.",
-    "description": "Un site de satiră despre administrația locală: mai puține promisiuni, mai multă observație și zero ședințe cu ușa închisă — dar cu ușa deschisă la glumă.",
+    "title": "Zero școală, zero realizări, zero chef de muncă. **Votați-mă** pentru stabilitate: **productivitate zero**, dar **consecvență deplină**.",
+    "titleAccent": "",
+    "description": "Atuul meu? **Origine garantată: Bacău**. Restul e zgomot de fond. **Votați-mă**, plecați cu bine în diaspora — **ne vedem de Crăciun**.",
     "primaryAction": {
       "label": "Vezi propunerile absurde",
       "href": "#propuneri"
@@ -41,8 +41,8 @@
   },
   "observations": {
     "eyebrow": "Observații cu sursă și fără surprize",
-    "title": "Realitatea,",
-    "titleAccent": "cu mai mult umor.",
+    "title": "Dragi băcăuani: vă pasă de mine? Nici mie de voi. **Votați Partidul.** E onest.",
+    "titleAccent": "",
     "lead": "Trei observații despre cum arată administrația când formularul are mai multe pagini decât răbdarea cetățeanului.",
     "items": [
       {

@@ -6,6 +6,8 @@ const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => (
   "'": '&#39;'
 }[character]));
 
+const renderInline = (value) => escapeHtml(value).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+
 const safeHref = (value) => {
   const href = String(value);
   if (href.startsWith('#') || href.startsWith('https://') || href.startsWith('mailto:')) {
@@ -14,12 +16,16 @@ const safeHref = (value) => {
   return '#';
 };
 
-const renderSectionHead = (section, id) => `
+const renderSectionHead = (section, id) => {
+  const accent = section.titleAccent ? ` <em>${renderInline(section.titleAccent)}</em>` : '';
+
+  return `
   <div class="section-head">
     <p class="eyebrow">${escapeHtml(section.eyebrow)}</p>
-    <h2 id="${id}-title">${escapeHtml(section.title)} <em>${escapeHtml(section.titleAccent)}</em></h2>
-    <p class="lead">${escapeHtml(section.lead)}</p>
+    <h2 id="${id}-title">${renderInline(section.title)}${accent}</h2>
+    <p class="lead">${renderInline(section.lead)}</p>
   </div>`;
+};
 
 const renderHero = (hero) => {
   const scheduleItems = hero.schedule.items.map((item) => `
@@ -27,14 +33,15 @@ const renderHero = (hero) => {
       <time datetime="${escapeHtml(item.time)}">${escapeHtml(item.time)}</time>
       <span>${escapeHtml(item.text)}</span>
     </li>`).join('');
+  const titleAccent = hero.titleAccent ? `<br><em>${renderInline(hero.titleAccent)}</em>` : '';
 
   return `
   <section class="hero" id="top">
     <div class="shell hero-grid">
       <div>
         <p class="eyebrow">${escapeHtml(hero.eyebrow)}</p>
-        <h1>${escapeHtml(hero.title)}<br><em>${escapeHtml(hero.titleAccent)}</em></h1>
-        <p>${escapeHtml(hero.description)}</p>
+        <h1>${renderInline(hero.title)}${titleAccent}</h1>
+        <p>${renderInline(hero.description)}</p>
         <div class="hero-actions">
           <a class="button button-primary" href="${safeHref(hero.primaryAction.href)}">${escapeHtml(hero.primaryAction.label)}</a>
           <a class="button button-secondary" href="${safeHref(hero.secondaryAction.href)}">${escapeHtml(hero.secondaryAction.label)}</a>
