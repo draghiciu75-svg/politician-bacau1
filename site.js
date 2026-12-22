@@ -10,7 +10,7 @@ const renderInline = (value) => escapeHtml(value).replace(/\*\*(.+?)\*\*/g, '<st
 
 const safeHref = (value) => {
   const href = String(value);
-  if (href.startsWith('#') || href.startsWith('https://') || href.startsWith('mailto:')) {
+  if (href.startsWith('#') || href.startsWith('https://') || href.startsWith('mailto:') || href.endsWith('.html')) {
     return escapeHtml(href);
   }
   return '#';
@@ -147,23 +147,32 @@ const renderFooter = (footer) => `
     <p class="disclaimer">${escapeHtml(footer.disclaimer)}</p>
   </div>`;
 
+const pageRenderers = {
+  home: (content) => renderHero(content.hero),
+  observatii: (content) => renderObservations(content.observations),
+  propuneri: (content) => renderProposals(content.proposals),
+  comparatie: (content) => renderComparison(content.comparison),
+  despre: (content) => renderAbout(content.about),
+  contact: (content) => renderContact(content.contact)
+};
+
 const loadContent = async () => {
+  const page = document.body.dataset.page || 'home';
+  const renderPage = pageRenderers[page];
+  if (!renderPage) {
+    throw new Error(`Unknown page: ${page}`);
+  }
+
   const response = await fetch('content/site-content.json');
   if (!response.ok) {
     throw new Error(`HTTP ${response.status}`);
   }
 
   const content = await response.json();
-  document.title = content.metadata.title;
+  const pageTitle = content.metadata.pages && content.metadata.pages[page];
+  document.title = pageTitle || content.metadata.title;
   document.querySelector('meta[name="description"]').setAttribute('content', content.metadata.description);
-  document.getElementById('page-content').innerHTML = [
-    renderHero(content.hero),
-    renderObservations(content.observations),
-    renderProposals(content.proposals),
-    renderComparison(content.comparison),
-    renderAbout(content.about),
-    renderContact(content.contact)
-  ].join('');
+  document.getElementById('page-content').innerHTML = renderPage(content);
   document.getElementById('site-footer').innerHTML = renderFooter(content.footer);
 };
 

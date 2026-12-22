@@ -1,7 +1,15 @@
 {
   "metadata": {
-    "title": "Nu candidez. Doar observ și râd. | Bacău",
-    "description": "Site de satiră despre administrația locală din Bacău: observații, propuneri absurde și umor, fără promisiuni electorale."
+    "title": "Partidul | Bacău",
+    "description": "Site de satiră despre administrația locală din Bacău: observații, propuneri absurde și umor, fără promisiuni electorale.",
+    "pages": {
+      "home": "Partidul | Bacău",
+      "observatii": "Observații | Partidul",
+      "propuneri": "Propuneri | Partidul",
+      "comparatie": "Comparație | Partidul",
+      "despre": "Despre | Partidul",
+      "contact": "Contact | Partidul"
+    }
   },
   "hero": {
     "eyebrow": "Rusia e întinsă, dar Bacăul e și mai întins — Prut–Atlantic, noi vorbim mai multe limbi",
@@ -10,11 +18,11 @@
     "description": "Atuul meu? **Origine garantată: Bacău**. Restul e zgomot de fond. **Votați-mă**, plecați cu bine în diaspora — **ne vedem de Crăciun**.",
     "primaryAction": {
       "label": "Vezi propunerile absurde",
-      "href": "#propuneri"
+      "href": "propuneri.html"
     },
     "secondaryAction": {
       "label": "Scrie-mi",
-      "href": "#contact"
+      "href": "contact.html"
     },
     "schedule": {
       "eyebrow": "Programul zilei",

@@ -3,94 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nu candidez. Doar observ și râd. | Bacău</title>
-<meta name="description" content="Site de satiră despre administrația locală din Bacău: observații, propuneri absurde și umor, fără promisiuni electorale.">
+<title>Partidul | Bacău</title>
+<meta name="description" content="Site de satiră despre administrația locală din Bacău.">
 <meta name="theme-color" content="#142d27">
 <meta property="og:locale" content="ro_RO">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nu candidez. Doar observ și râd.">
-<meta property="og:description" content="Satiră locală despre ghișee, panglici și promisiuni.">
-<style>
-:root{--green:#142d27;--gold:#bd9564;--paper:#f6f3ed;--ink:#172923;--muted:#5a6660;--line:#dedbd2;--white:#fffefa}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
-a{color:inherit}
-.skip-link{position:absolute;left:-9999px;top:auto}
-.skip-link:focus{left:16px;top:16px;z-index:100;background:var(--gold);color:var(--green);padding:10px 14px;border-radius:8px;font-weight:700}
-.shell{width:min(1080px,calc(100% - 40px));margin:0 auto}
-.site-header{position:sticky;top:0;z-index:10;background:rgba(246,243,237,.96);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0}
-.brand{font-weight:800;letter-spacing:-.02em;text-decoration:none}
-.brand span{color:var(--gold)}
-.nav-links{display:flex;gap:20px;flex-wrap:wrap}
-.nav-links a{text-decoration:none;font-size:.9rem;font-weight:600}
-.nav-links a:hover{color:var(--gold)}
-.hero{background:var(--green);color:var(--paper);padding:72px 0}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,.8fr);gap:48px;align-items:center}
-.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:800;color:var(--gold);margin:0 0 14px}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15}
-h1{font-size:clamp(2.4rem,6vw,4.6rem);letter-spacing:-.04em;margin:0 0 22px}
-h1 em,h2 em{color:var(--gold);font-style:italic}
-.hero p{max-width:640px;color:rgba(246,243,237,.82);font-size:1.08rem}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.button{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 20px;font-weight:700;text-decoration:none;border:1px solid transparent}
-.button-primary{background:var(--gold);color:var(--green)}
-.button-secondary{border-color:rgba(246,243,237,.35);color:var(--paper)}
-.button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.schedule{background:var(--white);color:var(--ink);border-radius:20px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.18)}
-.schedule h2{font-size:1.25rem;margin:0 0 16px}
-.schedule ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.schedule li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.schedule li:last-child{border-bottom:0;padding-bottom:0}
-.schedule time{font-weight:800;color:var(--green)}
-.schedule span{color:var(--muted)}
-.section{padding:72px 0;border-bottom:1px solid var(--line)}
-.section-head{max-width:760px;margin-bottom:32px}
-.section h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 14px}
-.lead{color:var(--muted);font-size:1.05rem;margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px}
-.card h3{margin:0 0 10px;font-size:1.15rem}
-.card p{margin:0;color:var(--muted)}
-.tag{display:inline-block;margin-bottom:14px;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-.proposals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.proposal{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px}
-.number{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:var(--gold);font-weight:800;font-size:.82rem}
-.proposal h3{margin:18px 0 8px;font-size:1.15rem}
-.proposal p{margin:0;color:var(--muted)}
-.compare{background:#eae5da}
-.table-wrap{overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:18px}
-table{width:100%;border-collapse:collapse;min-width:560px}
-caption{text-align:left;padding:18px 20px;color:var(--muted);font-size:.9rem}
-th,td{padding:16px 20px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
-thead th{background:var(--green);color:var(--paper);border-top:0}
-tbody th{background:var(--white);color:var(--ink);width:22%}
-.about{background:var(--green);color:var(--paper)}
-.about p{color:rgba(246,243,237,.82);max-width:780px}
-.about strong{color:var(--gold)}
-.contact{text-align:center}
-.contact p{max-width:640px;margin:0 auto 24px;color:var(--muted)}
-.contact a{color:var(--green);font-weight:800}
-.footer{padding:28px 0}
-.footer p{margin:0;color:var(--muted);font-size:.85rem}
-.footer .disclaimer{margin-top:8px;font-size:.78rem}
-@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.proposals{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}}
-@media(max-width:520px){.shell{width:min(100% - 28px,1080px)}.hero,.section{padding:52px 0}.schedule{padding:20px}th,td{padding:14px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<meta property="og:title" content="Partidul | Bacău">
+<meta property="og:description" content="Site de satiră despre administrația locală din Bacău.">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body data-page="home">
 <a class="skip-link" href="#main">Sari la conținut</a>
 <header class="site-header">
   <div class="shell">
     <nav class="nav" aria-label="Navigație principală">
-      <a class="brand" href="#top">Partidul</a>
+      <a class="brand" href="index.html">Partidul</a>
       <div class="nav-links">
-        <a href="#observatii">Observații</a>
-        <a href="#propuneri">Propuneri</a>
-        <a href="#comparatie">Comparație</a>
-        <a href="#contact">Contact</a>
+        <a href="observatii.html">Observații</a>
+        <a href="propuneri.html">Propuneri</a>
+        <a href="comparatie.html">Comparație</a>
+        <a href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
       </div>
     </nav>
   </div>
