@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nu candidez. Doar observ. Și râd. | Bacău</title>
+<meta name="description" content="Un site despre ce nu merge în Bacău. Fără promisiuni, fără bani, fără reclame plătite în Deșteptarea.">
+<style>
+:root{--green:#142d27;--gold:#bd9564;--paper:#f6f3ed;--ink:#172923;--muted:#5a6660;--line:#dedbd2;--red:#a3321f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.7 Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink)}
+.shell{width:min(860px,calc(100% - 40px));margin:0 auto}
+.hero{background:var(--green);color:#fffefa;padding:88px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");pointer-events:none}
+.hero .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.7rem;font-weight:700;color:var(--gold);margin:0 0 18px;font-family:system-ui,sans-serif}
+.hero h1{font:500 clamp(2.3rem,6vw,3.8rem)/1.08 Georgia,serif;letter-spacing:-.03em;margin:0 0 22px;max-width:720px;position:relative;z-index:1}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{max-width:600px;font-size:1.08rem;line-height:1.8;color:rgba(255,254,250,.82);margin:0;position:relative;z-index:1}
+.hero-note{margin-top:32px;font-family:system-ui,sans-serif;font-size:.78rem;color:rgba(255,254,250,.6);letter-spacing:.04em;position:relative;z-index:1}
+
+.section{padding:72px 0;border-bottom:1px solid var(--line)}
+.section:last-of-type{border-bottom:0}
+.section .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.68rem;font-weight:800;color:var(--gold);margin:0 0 12px;font-family:system-ui,sans-serif}
+.section h2{font:600 clamp(1.8rem,4vw,2.6rem)/1.15 Georgia,serif;letter-spacing:-.02em;margin:0 0 14px}
+.section h2 em{color:var(--gold);font-style:italic}
+.section > .shell > p.lead{max-width:620px;color:var(--muted);margin:0 0 36px;font-size:1.02rem}
+
+.pamflet{background:#fffefa;border-left:4px solid var(--gold);padding:28px 30px;margin:0 0 22px}
+.pamflet h3{font:600 1.2rem Georgia,serif;margin:0 0 8px;color:var(--green)}
+.pamflet p{margin:0;font-size:.94rem;color:var(--muted);line-height:1.75}
+.pamflet .sursa{display:block;margin-top:12px;font-family:system-ui,sans-serif;font-size:.7rem;color:#9a8f80;letter-spacing:.04em}
+
+.propuneri{display:grid;gap:16px}
+.propunere{background:#fffefa;border:1px solid var(--line);padding:22px 24px;position:relative}
+.propunere::before{content:attr(data-nr);position:absolute;top:-1px;left:-1px;background:var(--green);color:var(--gold);font:700 .7rem system-ui,sans-serif;padding:4px 10px;letter-spacing:.08em}
+.propunere h3{font:600 1.08rem Georgia,serif;margin:16px 0 6px;color:var(--green)}
+.propunere p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.7}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:28px 0}
+.gallery figure{margin:0;position:relative;overflow:hidden;background:#eae5da}
+.gallery img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;background:linear-gradient(to top,rgba(11,31,26,.92),transparent);color:#fffefa;font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.04em;line-height:1.4}
+.gallery-wide{grid-column:span 2}
+.gallery-wide img{height:320px}
+
+.cine{background:#eae5da}
+.cine p{color:var(--muted);line-height:1.8;max-width:640px}
+.cine strong{color:var(--ink)}
+
+.contact{background:var(--green);color:#fffefa;padding:68px 0;text-align:center}
+.contact h2{color:#fffefa;margin-bottom:12px}
+.contact p{color:rgba(255,254,250,.78);max-width:520px;margin:0 auto 24px}
+.contact a{color:var(--gold);text-decoration:none;font-family:system-ui,sans-serif;font-weight:700;font-size:1.05rem}
+
+.footer{padding:28px 0;text-align:center;font-family:system-ui,sans-serif;font-size:.72rem;color:var(--muted)}
+
+@media(max-width:700px){
+  .hero{padding:64px 0 52px}
+  .section{padding:52px 0}
+  .pamflet{padding:22px 20px}
+  .gallery{grid-template-columns:1fr}
+  .gallery-wide{grid-column:auto}
+  .gallery-wide img{height:240px}
+  .gallery img{height:200px}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="shell">
+    <p class="eyebrow">Bacău · Administrație · Diaspora · Credință</p>
+    <h1>Nu candidez.<br><em>Doar observ. Și râd.</em></h1>
+    <p>Nu caut funcții. Nu caut bani. Am lucrat în administrația germană și în comunități din SUA. M-am întors acasă și văd ce nu merge. Site-ul ăsta e despre asta — fără promisiuni, fără reclame plătite în Deșteptarea, fără ședințe cu ușa închisă.</p>
+    <p class="hero-note">Fără donații. Fără sediu de partid. Fără ședințe cu ușa închisă. Doar observații.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Pamfletul zilei</p>
+    <h2>Deșteptarea — ziarul în care<br><em>toți sunt frumoși.</em></h2>
+    <p class="lead">În fiecare zi, aceleași fețe. Aceleași zâmbete. Aceleași mâini care taie panglici. Nimeni nu-i vede niciodată făcând ceva concret — dar îi vezi mereu în ziar. Pentru că au plătit.</p>
+
+    <div class="gallery">
+      <figure class="gallery-wide">
+        <img src="./img/bacau-primaria.jpg" alt="Primăria Bacău" loading="lazy">
+        <figcaption>Primăria Bacău — unde se decid lucrurile care nu se văd.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/bacau-coada.jpg" alt="Coadă la ghișeu" loading="lazy">
+        <figcaption>La ghișeu. Trei ore, două uși, un drum înapoi.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/bacau-santier.jpg" alt="Șantier neterminat" loading="lazy">
+        <figcaption>Panglica s-a tăiat. Drumul a rămas.</figcaption>
+      </figure>
+    </div>
+
+    <div class="pamflet">
+      <h3>„Aleșii care apar, dar nu se văd"</h3>
+      <p>Deșteptarea are 36 de ani de tradiție. În fiecare zi, paginile sunt pline de pozele consilierilor locali și județeni. La inaugurări, la tăieri de panglici, la „întâlniri cu cetățenii". Dar când e vorba de o groapă în asfalt, de un autobuz care nu vine, de un certificat care durează trei ore — nu-i vezi nicăieri. Pozele sunt pentru ei. Reclamele sunt plătite. Cetățeanul rămâne cu coada la ghișeu.</p>
+      <span class="sursa">Observație personală. Fără sursă plătită.</span>
+    </div>
+
+    <div class="pamflet">
+      <h3>„Consiliul Local — ședințe cu ușa închisă, decizii cu votul deschis"</h3>
+      <p>Consiliul Local Bacău se întrunește. Se votează. Se aprobă. Apoi se abrogă. În ianuarie 2026, trei proiecte de hotărâre au fost aprobate cu 15 voturi, apoi s-a constatat că majoritatea calificată era de 16, și s-a propus abrogarea lor. Între timp, cetățeanul nu știe nici ce s-a votat, nici de ce, nici cine a câștigat. Dar poza în ziar e frumoasă.</p>
+      <span class="sursa">Sursa: document public al Primăriei Bacău.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Karlsruhe vs. Bacău</p>
+    <h2>Ce am văzut acolo.<br><em>Ce văd aici.</em></h2>
+    <p class="lead">Doi ani la Landratsamt Karlsruhe. Jumătate de an pentru guvernul federal german. Nu e teorie — e ce am făcut cu mâinile mele.</p>
+
+    <div class="gallery">
+      <figure>
+        <img src="./img/karlsruhe-landratsamt.jpg" alt="Landratsamt Karlsruhe" loading="lazy">
+        <figcaption>Landratsamt Karlsruhe — unde certificatul se eliberează în 3 minute.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/bacau-ghiseu.jpg" alt="Ghișeu în Bacău" loading="lazy">
+        <figcaption>La Bacău — unde afli la ghișeu că trebuia la alt ghișeu.</figcaption>
+      </figure>
+    </div>
+
+    <div class="pamflet">
+      <h3>La Karlsruhe: certificatul în 3 minute. La Bacău: trei ore, două ghișee, un drum înapoi.</h3>
+      <p>În Germania, procedurile sunt digitalizate. Nu pentru că ar fi mai deștepți — ci pentru că sistemul e construit să nu te pună pe tine să alergi între ghișee. La Bacău, digitalizarea e încă un proiect cu bani din PNRR, în timp ce cetățeanul stă la coadă. Nu e o problemă de inteligență. E o problemă de voință.</p>
+      <span class="sursa">Experiență personală: Landratsamt Karlsruhe, 2022–2024.</span>
+    </div>
+
+    <div class="pamflet">
+      <h3>La Karlsruhe: funcționarul te sună. La Bacău: tu îl cauți pe funcționar.</h3>
+      <p>În administrația germană, dacă lipsește un act, primești un telefon sau un email. Ți se spune exact ce lipsește, unde să-l aduci, cât durează. La Bacău, afli la ghișeu, după ce ai stat la coadă, că de fapt trebuia la alt ghișeu, cu alt formular, și că programul s-a terminat acum cinci minute.</p>
+      <span class="sursa">Experiență personală.</span>
+    </div>
+
+    <div class="pamflet">
+      <h3>La Karlsruhe: diaspora se întoarce. La Bacău: diaspora se întoarce — și pleacă iar.</h3>
+      <p>Bacăul are una dintre cele mai mari ponderi de forță de muncă plecată în străinătate. Germania are programe concrete de reintegrare pentru cei care se întorc. Bacăul are... ghișee. Și o coadă. Și un formular. Și încă un formular. Și încă o coadă. Și apoi, brusc, te întrebi de ce nu se întoarce nimeni.</p>
+      <span class="sursa">Observație personală.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Propuneri absurde pentru o administrație reală</p>
+    <h2>Ce ar trebui să facem.<br><em>Ce facem de fapt.</em></h2>
+    <p class="lead">Stilul Die PARTEI: propuneri atât de absurde încât devin evidente. Pentru că realitatea din Bacău e deja absurdă.</p>
+
+    <div class="propuneri">
+      <div class="propunere" data-nr="01">
+        <h3>Interzicerea pozelor în Deșteptarea pentru aleșii care nu au făcut nimic în ultimele 30 de zile</h3>
+        <p>Dacă nu ai rezolvat o problemă concretă — o groapă, un autobuz, un certificat — nu apare în ziar. Simplu. Poza costă. Fapta nu.</p>
+      </div>
+      <div class="propunere" data-nr="02">
+        <h3>Obligativitatea ca fiecare ședință de consiliu să fie transmisă live, cu comentarii deschise</h3>
+        <p>Nu după. Nu rezumat. Live. Cu cetățeanul care poate întreba în timp real. Dacă votează ceva, explică atunci. Nu la următoarea ședință, când nimeni nu mai știe despre ce e vorba.</p>
+      </div>
+      <div class="propunere" data-nr="03">
+        <h3>Un ghișeu unic real, nu „ghișeu unic" cu trei uși</h3>
+        <p>La Karlsruhe există. La Bacău se numește „ghișeu unic" dar are trei uși, două programe diferite și un funcționar care nu știe ce face celălalt. Propunere: o singură ușă, un singur program, un singur funcționar care rezolvă tot.</p>
+      </div>
+      <div class="propunere" data-nr="04">
+        <h3>Raporte publice de activitate pentru fiecare consilier local, în format deschis</h3>
+        <p>Nu „am participat la ședințe". Ci: ce am votat, ce am propus, ce am rezolvat, ce nu am rezolvat. Public. La vedere. Dacă nu poți completa, nu candida.</p>
+      </div>
+      <div class="propunere" data-nr="05">
+        <h3>Desființarea pozelor de la tăieri de panglici</h3>
+        <p>Panglica se taie o dată. Poza rămâne pentru totdeauna. Dar drumul rămâne neterminat. Propunere: panglica se taie, dar poza se face abia după ce drumul e circulabil. Nu înainte.</p>
+      </div>
+      <div class="propunere" data-nr="06">
+        <h3>O taxă pe „promisiuni electorale nerespectate"</h3>
+        <p>Dacă promiți ceva în campanie și nu faci, plătești. Nu o amendă simbolică — o taxă reală, din buzunarul tău. Nu din bugetul primăriei. Din buzunarul tău. Propunere: 10% din salariul de consilier pentru fiecare promisiune nerespectată. Vezi ce repede se respectă promisiunile.</p>
+      </div>
+      <div class="propunere" data-nr="07">
+        <h3>Interzicerea cuvântului „în curând" în documentele oficiale</h3>
+        <p>„În curând" nu este un termen. Este o scuză. Propunere: fiecare document oficial trebuie să conțină o dată concretă, un nume concret, un număr concret. Dacă nu poți scrie data, nu poți promite.</p>
+      </div>
+      <div class="propunere" data-nr="08">
+        <h3>Un „consilier local de umbre" pentru fiecare consilier real</h3>
+        <p>Ca în sistemul german de „Schattenkabinett". Un cetățean ales aleatoriu care urmărește activitatea consilierului și raportează public ce a făcut. Nu pentru pedeapsă — pentru transparență. Dacă consilierul nu are nimic de ascuns, nu are nimic de pierdut.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Diaspora</p>
+    <h2>Băcăuanii din Germania.<br><em>Ce îi împiedică să se întoarcă.</em></h2>
+    <p class="lead">Bacăul are una dintre cele mai mari ponderi de forță de muncă plecată în străinătate. Germania are programe concrete de reintegrare. Bacăul are... ghișee.</p>
+
+    <div class="gallery">
+      <figure>
+        <img src="./img/diaspora-germania.jpg" alt="Diaspora în Germania" loading="lazy">
+        <figcaption>Diaspora — cei care au plecat. Și care s-ar întoarce, dacă ar putea.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/diaspora-intoarcere.jpg" alt="Întoarcere în Bacău" loading="lazy">
+        <figcaption>Întoarcerea — unde începe coada la ghișeu.</figcaption>
+      </figure>
+    </div>
+
+    <div class="pamflet">
+      <h3>„M-am întors acasă. Și am plecat iar."</h3>
+      <p>Nu pentru că nu-mi iubesc orașul. Ci pentru că orașul nu mă iubește înapoi. Nu mă întreabă ce știu, ce am învățat, ce aș putea face. Mă întreabă doar ce act am. Și dacă actul nu e la dosar, mă trimite la alt ghișeu. Și la altul. Și la altul. Și într-un final, mă întorc în Germania. Nu pentru bani. Pentru că acolo sistemul mă tratează ca pe un om, nu ca pe un dosar.</p>
+      <span class="sursa">Observație personală.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section cine">
+  <div class="shell">
+    <p class="eyebrow">Cine sunt</p>
+    <h2>Constantin Daniel Ziegler.<br><em>Fără promisiuni.</em></h2>
+    <p><strong>Nu caut bani.</strong> Nu caut funcții. Nu caut să intru în politică pentru a mă îmbogăți. Am lucrat în Germania, în administrația publică (Landratsamt Karlsruhe, guvernul federal). Am lucrat în SUA, ca pastor de tineret. M-am întors acasă în Bacău.</p>
+    <p><strong>Ce vreau:</strong> să aduc o schimbare autentică. Nu prin promisiuni, ci prin observație. Nu prin reclame plătite în Deșteptarea, ci prin fapte care se văd. Nu prin funcții, ci prin exemple.</p>
+    <p><strong>Ce nu vreau:</strong> să fiu încă unul dintre aceia care apar în ziar în fiecare zi, zâmbind, fără să fi făcut nimic concret. Dacă nu pot face ceva util, mai bine tac.</p>
+    <p style="margin-top:28px;font-family:system-ui,sans-serif;font-size:.82rem;color:#9a8f80">Site-ul ăsta nu are donații. Nu are sediu. Nu are ședințe cu ușa închisă. Are doar observații.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="shell">
+    <h2>Hai să vorbim.</h2>
+    <p>Dacă ești din Bacău, din diaspora, sau doar vrei să discuți despre cum putem face administrația mai eficientă — scrie-mi.</p>
+    <p><a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="shell">
+    <p>Constantin Daniel Ziegler · Bacău · Fără promisiuni. Doar observații.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nu candidez. Doar observ. Și râd. | Bacău</title>
+<meta name="description" content="Un site despre ce nu merge în Bacău. Fără promisiuni, fără bani, fără reclame plătite în Deșteptarea.">
+<style>
+:root{--green:#142d27;--gold:#bd9564;--paper:#f6f3ed;--ink:#172923;--muted:#5a6660;--line:#dedbd2;--red:#a3321f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.7 Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink)}
+.shell{width:min(860px,calc(100% - 40px));margin:0 auto}
+.hero{background:var(--green);color:#fffefa;padding:88px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");pointer-events:none}
+.hero .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.7rem;font-weight:700;color:var(--gold);margin:0 0 18px;font-family:system-ui,sans-serif}
+.hero h1{font:500 clamp(2.3rem,6vw,3.8rem)/1.08 Georgia,serif;letter-spacing:-.03em;margin:0 0 22px;max-width:720px;position:relative;z-index:1}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{max-width:600px;font-size:1.08rem;line-height:1.8;color:rgba(255,254,250,.82);margin:0;position:relative;z-index:1}
+.hero-note{margin-top:32px;font-family:system-ui,sans-serif;font-size:.78rem;color:rgba(255,254,250,.6);letter-spacing:.04em;position:relative;z-index:1}
+
+.section{padding:72px 0;border-bottom:1px solid var(--line)}
+.section:last-of-type{border-bottom:0}
+.section .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.68rem;font-weight:800;color:var(--gold);margin:0 0 12px;font-family:system-ui,sans-serif}
+.section h2{font:600 clamp(1.8rem,4vw,2.6rem)/1.15 Georgia,serif;letter-spacing:-.02em;margin:0 0 14px}
+.section h2 em{color:var(--gold);font-style:italic}
+.section > .shell > p.lead{max-width:620px;color:var(--muted);margin:0 0 36px;font-size:1.02rem}
+
+.pamflet{background:#fffefa;border-left:4px solid var(--gold);padding:28px 30px;margin:0 0 22px}
+.pamflet h3{font:600 1.2rem Georgia,serif;margin:0 0 8px;color:var(--green)}
+.pamflet p{margin:0;font-size:.94rem;color:var(--muted);line-height:1.75}
+.pamflet .sursa{display:block;margin-top:12px;font-family:system-ui,sans-serif;font-size:.7rem;color:#9a8f80;letter-spacing:.04em}
+
+.propuneri{display:grid;gap:16px}
+.propunere{background:#fffefa;border:1px solid var(--line);padding:22px 24px;position:relative}
+.propunere::before{content:attr(data-nr);position:absolute;top:-1px;left:-1px;background:var(--green);color:var(--gold);font:700 .7rem system-ui,sans-serif;padding:4px 10px;letter-spacing:.08em}
+.propunere h3{font:600 1.08rem Georgia,serif;margin:16px 0 6px;color:var(--green)}
+.propunere p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.7}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:28px 0}
+.gallery figure{margin:0;position:relative;overflow:hidden;background:#eae5da}
+.gallery img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;background:linear-gradient(to top,rgba(11,31,26,.92),transparent);color:#fffefa;font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.04em;line-height:1.4}
+.gallery-wide{grid-column:span 2}
+.gallery-wide img{height:320px}
+
+.cine{background:#eae5da}
+.cine p{color:var(--muted);line-height:1.8;max-width:640px}
+.cine strong{color:var(--ink)}
+
+.contact{background:var(--green);color:#fffefa;padding:68px 0;text-align:center}
+.contact h2{color:#fffefa;margin-bottom:12px}
+.contact p{color:rgba(255,254,250,.78);max-width:520px;margin:0 auto 24px}
+.contact a{color:var(--gold);text-decoration:none;font-family:system-ui,sans-serif;font-weight:700;font-size:1.05rem}
+
+.footer{padding:28px 0;text-align:center;font-family:system-ui,sans-serif;font-size:.72rem;color:var(--muted)}
+
+@media(max-width:700px){
+  .hero{padding:64px 0 52px}
+  .section{padding:52px 0}
+  .pamflet{padding:22px 20px}
+  .gallery{grid-template-columns:1fr}
+  .gallery-wide{grid-column:auto}
+  .gallery-wide img{height:240px}
+  .gallery img{height:200px}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="shell">
+    <p class="eyebrow">Bacău · Administrație · Diaspora · Credință</p>
+    <h1>Nu candidez.<br><em>Doar observ. Și râd.</em></h1>
+    <p>Nu caut funcții. Nu caut bani. Am lucrat în administrația germană și în comunități din SUA. M-am întors acasă și văd ce nu merge. Site-ul ăsta e despre asta — fără promisiuni, fără reclame plătite în Deșteptarea, fără ședințe cu ușa închisă.</p>
+    <p class="hero-note">Fără donații. Fără sediu de partid. Fără ședințe cu ușa închisă. Doar observații.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Pamfletul zilei</p>
+    <h2>Deșteptarea — ziarul în care<br><em>toți sunt frumoși.</em></h2>
+    <p class="lead">În fiecare zi, aceleași fețe. Aceleași zâmbete. Aceleași mâini care taie panglici. Nimeni nu-i vede niciodată făcând ceva concret — dar îi vezi mereu în ziar. Pentru că au plătit.</p>
+
+    <div class="gallery">
+      <figure class="gallery-wide">
+        <img src="./img/bacau-primaria.jpg" alt="Primăria Bacău" loading="lazy">
+        <figcaption>Primăria Bacău — unde se decid lucrurile care nu se văd.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/bacau-coada.jpg" alt="Coadă la ghișeu" loading="lazy">
+        <figcaption>La ghișeu. Trei ore, două uși, un drum înapoi.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/bacau-santier.jpg" alt="Șantier neterminat" loading="lazy">
+        <figcaption>Panglica s-a tăiat. Drumul a rămas.</figcaption>
+      </figure>
+    </div>
+
+    <div class="pamflet">
+      <h3>„Aleșii care apar, dar nu se văd"</h3>
+      <p>Deșteptarea are 36 de ani de tradiție. În fiecare zi, paginile sunt pline de pozele consilierilor locali și județeni. La inaugurări, la tăieri de panglici, la „întâlniri cu cetățenii". Dar când e vorba de o groapă în asfalt, de un autobuz care nu vine, de un certificat care durează trei ore — nu-i vezi nicăieri. Pozele sunt pentru ei. Reclamele sunt plătite. Cetățeanul rămâne cu coada la ghișeu.</p>
+      <span class="sursa">Observație personală. Fără sursă plătită.</span>
+    </div>
+
+    <div class="pamflet">
+      <h3>„Consiliul Local — ședințe cu ușa închisă, decizii cu votul deschis"</h3>
+      <p>Consiliul Local Bacău se întrunește. Se votează. Se aprobă. Apoi se abrogă. În ianuarie 2026, trei proiecte de hotărâre au fost aprobate cu 15 voturi, apoi s-a constatat că majoritatea calificată era de 16, și s-a propus abrogarea lor. Între timp, cetățeanul nu știe nici ce s-a votat, nici de ce, nici cine a câștigat. Dar poza în ziar e frumoasă.</p>
+      <span class="sursa">Sursa: document public al Primăriei Bacău.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Karlsruhe vs. Bacău</p>
+    <h2>Ce am văzut acolo.<br><em>Ce văd aici.</em></h2>
+    <p class="lead">Doi ani la Landratsamt Karlsruhe. Jumătate de an pentru guvernul federal german. Nu e teorie — e ce am făcut cu mâinile mele.</p>
+
+    <div class="gallery">
+      <figure>
+        <img src="./img/karlsruhe-landratsamt.jpg" alt="Landratsamt Karlsruhe" loading="lazy">
+        <figcaption>Landratsamt Karlsruhe — unde certificatul se eliberează în 3 minute.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/bacau-ghiseu.jpg" alt="Ghișeu în Bacău" loading="lazy">
+        <figcaption>La Bacău — unde afli la ghișeu că trebuia la alt ghișeu.</figcaption>
+      </figure>
+    </div>
+
+    <div class="pamflet">
+      <h3>La Karlsruhe: certificatul în 3 minute. La Bacău: trei ore, două ghișee, un drum înapoi.</h3>
+      <p>În Germania, procedurile sunt digitalizate. Nu pentru că ar fi mai deștepți — ci pentru că sistemul e construit să nu te pună pe tine să alergi între ghișee. La Bacău, digitalizarea e încă un proiect cu bani din PNRR, în timp ce cetățeanul stă la coadă. Nu e o problemă de inteligență. E o problemă de voință.</p>
+      <span class="sursa">Experiență personală: Landratsamt Karlsruhe, 2022–2024.</span>
+    </div>
+
+    <div class="pamflet">
+      <h3>La Karlsruhe: funcționarul te sună. La Bacău: tu îl cauți pe funcționar.</h3>
+      <p>În administrația germană, dacă lipsește un act, primești un telefon sau un email. Ți se spune exact ce lipsește, unde să-l aduci, cât durează. La Bacău, afli la ghișeu, după ce ai stat la coadă, că de fapt trebuia la alt ghișeu, cu alt formular, și că programul s-a terminat acum cinci minute.</p>
+      <span class="sursa">Experiență personală.</span>
+    </div>
+
+    <div class="pamflet">
+      <h3>La Karlsruhe: diaspora se întoarce. La Bacău: diaspora se întoarce — și pleacă iar.</h3>
+      <p>Bacăul are una dintre cele mai mari ponderi de forță de muncă plecată în străinătate. Germania are programe concrete de reintegrare pentru cei care se întorc. Bacăul are... ghișee. Și o coadă. Și un formular. Și încă un formular. Și încă o coadă. Și apoi, brusc, te întrebi de ce nu se întoarce nimeni.</p>
+      <span class="sursa">Observație personală.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Propuneri absurde pentru o administrație reală</p>
+    <h2>Ce ar trebui să facem.<br><em>Ce facem de fapt.</em></h2>
+    <p class="lead">Stilul Die PARTEI: propuneri atât de absurde încât devin evidente. Pentru că realitatea din Bacău e deja absurdă.</p>
+
+    <div class="propuneri">
+      <div class="propunere" data-nr="01">
+        <h3>Interzicerea pozelor în Deșteptarea pentru aleșii care nu au făcut nimic în ultimele 30 de zile</h3>
+        <p>Dacă nu ai rezolvat o problemă concretă — o groapă, un autobuz, un certificat — nu apare în ziar. Simplu. Poza costă. Fapta nu.</p>
+      </div>
+      <div class="propunere" data-nr="02">
+        <h3>Obligativitatea ca fiecare ședință de consiliu să fie transmisă live, cu comentarii deschise</h3>
+        <p>Nu după. Nu rezumat. Live. Cu cetățeanul care poate întreba în timp real. Dacă votează ceva, explică atunci. Nu la următoarea ședință, când nimeni nu mai știe despre ce e vorba.</p>
+      </div>
+      <div class="propunere" data-nr="03">
+        <h3>Un ghișeu unic real, nu „ghișeu unic" cu trei uși</h3>
+        <p>La Karlsruhe există. La Bacău se numește „ghișeu unic" dar are trei uși, două programe diferite și un funcționar care nu știe ce face celălalt. Propunere: o singură ușă, un singur program, un singur funcționar care rezolvă tot.</p>
+      </div>
+      <div class="propunere" data-nr="04">
+        <h3>Raporte publice de activitate pentru fiecare consilier local, în format deschis</h3>
+        <p>Nu „am participat la ședințe". Ci: ce am votat, ce am propus, ce am rezolvat, ce nu am rezolvat. Public. La vedere. Dacă nu poți completa, nu candida.</p>
+      </div>
+      <div class="propunere" data-nr="05">
+        <h3>Desființarea pozelor de la tăieri de panglici</h3>
+        <p>Panglica se taie o dată. Poza rămâne pentru totdeauna. Dar drumul rămâne neterminat. Propunere: panglica se taie, dar poza se face abia după ce drumul e circulabil. Nu înainte.</p>
+      </div>
+      <div class="propunere" data-nr="06">
+        <h3>O taxă pe „promisiuni electorale nerespectate"</h3>
+        <p>Dacă promiți ceva în campanie și nu faci, plătești. Nu o amendă simbolică — o taxă reală, din buzunarul tău. Nu din bugetul primăriei. Din buzunarul tău. Propunere: 10% din salariul de consilier pentru fiecare promisiune nerespectată. Vezi ce repede se respectă promisiunile.</p>
+      </div>
+      <div class="propunere" data-nr="07">
+        <h3>Interzicerea cuvântului „în curând" în documentele oficiale</h3>
+        <p>„În curând" nu este un termen. Este o scuză. Propunere: fiecare document oficial trebuie să conțină o dată concretă, un nume concret, un număr concret. Dacă nu poți scrie data, nu poți promite.</p>
+      </div>
+      <div class="propunere" data-nr="08">
+        <h3>Un „consilier local de umbre" pentru fiecare consilier real</h3>
+        <p>Ca în sistemul german de „Schattenkabinett". Un cetățean ales aleatoriu care urmărește activitatea consilierului și raportează public ce a făcut. Nu pentru pedeapsă — pentru transparență. Dacă consilierul nu are nimic de ascuns, nu are nimic de pierdut.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <p class="eyebrow">Diaspora</p>
+    <h2>Băcăuanii din Germania.<br><em>Ce îi împiedică să se întoarcă.</em></h2>
+    <p class="lead">Bacăul are una dintre cele mai mari ponderi de forță de muncă plecată în străinătate. Germania are programe concrete de reintegrare. Bacăul are... ghișee.</p>
+
+    <div class="gallery">
+      <figure>
+        <img src="./img/diaspora-germania.jpg" alt="Diaspora în Germania" loading="lazy">
+        <figcaption>Diaspora — cei care au plecat. Și care s-ar întoarce, dacă ar putea.</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/diaspora-intoarcere.jpg" alt="Întoarcere în Bacău" loading="lazy">
+        <figcaption>Întoarcerea — unde începe coada la ghișeu.</figcaption>
+      </figure>
+    </div>
+
+    <div class="pamflet">
+      <h3>„M-am întors acasă. Și am plecat iar."</h3>
+      <p>Nu pentru că nu-mi iubesc orașul. Ci pentru că orașul nu mă iubește înapoi. Nu mă întreabă ce știu, ce am învățat, ce aș putea face. Mă întreabă doar ce act am. Și dacă actul nu e la dosar, mă trimite la alt ghișeu. Și la altul. Și la altul. Și într-un final, mă întorc în Germania. Nu pentru bani. Pentru că acolo sistemul mă tratează ca pe un om, nu ca pe un dosar.</p>
+      <span class="sursa">Observație personală.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section cine">
+  <div class="shell">
+    <p class="eyebrow">Cine sunt</p>
+    <h2>Constantin Daniel Ziegler.<br><em>Fără promisiuni.</em></h2>
+    <p><strong>Nu caut bani.</strong> Nu caut funcții. Nu caut să intru în politică pentru a mă îmbogăți. Am lucrat în Germania, în administrația publică (Landratsamt Karlsruhe, guvernul federal). Am lucrat în SUA, ca pastor de tineret. M-am întors acasă în Bacău.</p>
+    <p><strong>Ce vreau:</strong> să aduc o schimbare autentică. Nu prin promisiuni, ci prin observație. Nu prin reclame plătite în Deșteptarea, ci prin fapte care se văd. Nu prin funcții, ci prin exemple.</p>
+    <p><strong>Ce nu vreau:</strong> să fiu încă unul dintre aceia care apar în ziar în fiecare zi, zâmbind, fără să fi făcut nimic concret. Dacă nu pot face ceva util, mai bine tac.</p>
+    <p style="margin-top:28px;font-family:system-ui,sans-serif;font-size:.82rem;color:#9a8f80">Site-ul ăsta nu are donații. Nu are sediu. Nu are ședințe cu ușa închisă. Are doar observații.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="shell">
+    <h2>Hai să vorbim.</h2>
+    <p>Dacă ești din Bacău, din diaspora, sau doar vrei să discuți despre cum putem face administrația mai eficientă — scrie-mi.</p>
+    <p><a href="mailto:11constantindan@gmail.com">11constantindan@gmail.com</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="shell">
+    <p>Constantin Daniel Ziegler · Bacău · Fără promisiuni. Doar observații.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+head -3 ~/Desktop/bacau-site/index.html
