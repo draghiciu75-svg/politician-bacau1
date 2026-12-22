@@ -1,6 +1,6 @@
 # politician-bacau1
 
-Static website about public administration and civic life in Bacău, Romania. The page is written in Romanian and uses only local HTML and CSS.
+Satirical static website about public administration and civic life in Bacău, Romania. The page is written in Romanian and uses only local HTML and CSS. Its texts are humorous exaggerations, not factual claims or electoral recommendations.
 
 ## Local development
 
